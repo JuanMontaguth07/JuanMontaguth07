@@ -25,8 +25,8 @@
 - :rocket: I build web applications and systems integrating `APIs`, `SQL/NoSQL` databases and full-stack solutions
 - :student: I’m currently learning `Computer Science` and improving my skills in `Software Engineering`
 - :nerd_face: `learning new things` and improving my problem-solving mindset
-- :thinking: I’m currently open for a new `job opportunity`, this is [MY RESUME](haven't create yet)
-- :boom: You can visit [MY WEBSITE](haven't create yet).
+- :thinking: I’m currently open for a new `job opportunity`
+- :boom: You can visit https://juandevportfolio.vercel.app/en
 <br>
 
 
