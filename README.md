@@ -28,7 +28,7 @@
  
 ## 🧠 About me
  
-<img align="right" width="150" src="./assets/devbot.svg" alt="Dev bot mascot"/>
+<img align="right" width="220" src="./assets/devbot.svg" alt="Dev bot mascot"/>
  
 > *I don't want to just write code. I want to build things.*
  
@@ -46,7 +46,7 @@
   even if raw      and who has it      prototype      learn, rebuild
 ```
  
-<p align="center"><img src="./assets/divider.svg" width="100%" alt=""/></p>
+<p align="center"><img src="./assets/divider-code.svg" width="100%" alt=""/></p>
  
 ## 💼 Experience
  
@@ -57,7 +57,7 @@
 | **Oct 2025** | Web Developer · Personal project | Weather web app consuming dynamic API data with a UX-first interface. |
 | **Mar 2024 – 2026** | Web Developer · **SAYFER** (SENA) | Poultry farm management system: inventory, feeding, medication and mortality tracking. |
  
-<p align="center"><img src="./assets/divider.svg" width="100%" alt=""/></p>
+<p align="center"><img src="./assets/divider-data.svg" width="100%" alt=""/></p>
  
 ## 🚀 Featured projects
  
@@ -70,7 +70,7 @@
 | 🌐 [**Portfolio**](https://github.com/JuanMontaguth07/juandevportfolio) | My portfolio, designed and built from scratch. | Next.js · Tailwind CSS · TypeScript |
 | 🌦️ [**Weather App**](https://github.com/JuanMontaguth07/weather-app-test) | Weather website with live API data. | HTML · CSS · JavaScript |
  
-<p align="center"><img src="./assets/divider.svg" width="100%" alt=""/></p>
+<p align="center"><img src="./assets/divider-wave.svg" width="100%" alt=""/></p>
  
 ## 🛠️ Tech stack
  
@@ -108,7 +108,7 @@
   <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor"/>
 </p>
  
-<p align="center"><img src="./assets/divider.svg" width="100%" alt=""/></p>
+<p align="center"><img src="./assets/divider-pixels.svg" width="100%" alt=""/></p>
  
 ## 🏅 Certifications & languages
  
@@ -116,7 +116,7 @@
  
 🇨🇴 Spanish — native  ·  🇺🇸 English — B2  ·  🇩🇪 German — A1  ·  🇧🇷 Portuguese — A1
  
-<p align="center"><img src="./assets/divider.svg" width="100%" alt=""/></p>
+<p align="center"><img src="./assets/divider-comet.svg" width="100%" alt=""/></p>
  
 ## 📊 GitHub activity
  
